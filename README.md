@@ -108,5 +108,7 @@ Nirbhaya is a women-only mobile app designed to connect female users with verifi
   <p><em>Because every woman deserves to travel without fear</em></p>
   
   ### Created By
-  [Arun Kukrety](https://github.com/arunk-03) • [Swayam Bansal](https://github.com/swymbnsl)
+<div>
+  [Adi Shankar](https://github.com/adishankar-04) •
+  [Praveen Reddy](https://github.com/praveenreeddy-07)
 </div>
